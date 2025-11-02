@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timesheet Application</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Timesheet Application</h1>
+
+    <input type="text" id="task" placeholder="Enter task/project name" />
+    <input type="number" id="hours" placeholder="Hours worked" />
+    <textarea id="remarks" placeholder="Add remarks (optional)"></textarea>
+
+    <button id="addBtn" onclick="addEntry()">Add Entry</button>
+
+    <h2>UI Evaluation Assignment – Timesheet Application</h2>
+    <p><strong>By:</strong> Izhar Ul Hassan PN | <strong>Date:</strong> 3 Nov 2025</p>
+
+    <h3>Logged Entries</h3>
+    <table id="entriesTable">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Hours</th>
+          <th>Remarks</th>
+          <th>Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="entriesBody"></tbody>
+    </table>
+
+    <p id="totalHours">Total Hours This Week: 0</p>
+
+    <h3>Visual Summary</h3>
+    <canvas id="hoursChart" width="600" height="250"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
